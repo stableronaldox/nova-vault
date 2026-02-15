@@ -1,8 +1,8 @@
-# AuroraMint
+# NovaVault
 
-AuroraMint is a decentralized NFT marketplace on Stacks built for creators, collectors, and teams who want flexible minting, transparent trading, and Bitcoin-secured settlement.
+NovaVault is a decentralized NFT marketplace on Stacks built for creators, collectors, and teams who want flexible minting, transparent trading, and Bitcoin-secured settlement.
 
-## What AuroraMint Delivers
+## What NovaVault Delivers
 
 - **Creator-first minting** with SIP-009 NFTs, metadata control, and royalties.
 - **Multi-mode trading** including fixed-price listings, offers, and auctions.
@@ -27,8 +27,8 @@ AuroraMint is a decentralized NFT marketplace on Stacks built for creators, coll
 ### Install
 
 ```bash
-git clone https://github.com/floxxih/green-ledger-sys.git
-cd green-ledger-sys
+git clone https://github.com/stableronaldox/nova-vault.git
+cd nova-vault
 npm install
 cd frontend && npm install
 ```
@@ -55,7 +55,7 @@ npm run dev
 
 ## Testing
 
-AuroraMint includes comprehensive test coverage for all smart contract functionality using Clarinet SDK and Vitest.
+NovaVault includes comprehensive test coverage for all smart contract functionality using Clarinet SDK and Vitest.
 
 ### Running Tests
 
